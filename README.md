@@ -1,3 +1,16 @@
+<h1 align="center">Hi 👋, I'm Jashwanth Reddy</h1>
+
+<h3 align="center">ECE Student • Embedded Systems Enthusiast • Problem Solver</h3>
+
+<p align="center">
+Focused on building real-world projects using Embedded Systems, IoT, and Programming.<br>
+Passionate about ESP32, Python, C, and Electronics integration.
+</p>
+
+<p align="center">
+Computer Science & Electronics Learner | Aspiring Embedded & Software Engineer
+</p>
+
 # 💫 About Me:
  Electronics and Communication Engineering Student <br>Passionate about Embedded Systems, Programming, and Problem Solving <br>Currently working on ESP32-CAM based security and IoT projects <br>Interested in VLSI and Software Development  <br>Skills<br>- Programming: HTML,CSS, Python, C, Assembly Language ,C++  <br>- Embedded Systems: ESP32, Arduino, Sensors, IoT  <br>- Core Subjects: Digital Electronics, Communication Systems, Microprocessors  <br>- Tools: Git, GitHub, VS Code, MULTI SIM, MATLAB,CADENCE VERILOG HDL ,IDLE PYTHON(basic)<br> Currently Learning<br>- Advanced Embedded Systems  <br>- Data Structures and Algorithms  <br>- IoT and Automation 
 
